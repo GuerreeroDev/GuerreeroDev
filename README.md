@@ -1,11 +1,3 @@
-# GUERRERO
-
-### Desarrollador de Software | Construyendo experiencias digitales
-
-Diseño y desarrollo soluciones digitales modernas, centradas en una arquitectura limpia, interfaces intuitivas y software escalable.
-
----
-
 ## Sobre mí
 
 Soy un desarrollador apasionado por la tecnología, la ingeniería de software y el aprendizaje continuo.
