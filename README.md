@@ -1,49 +1,48 @@
 ## Sobre mí
 
-Soy un desarrollador apasionado por la tecnología, la ingeniería de software y el aprendizaje continuo.
+Soy desarrollador web con especial interés en el frontend y el diseño de interfaces minimalistas.
 
-Disfruto transformando ideas en productos funcionales, resolviendo problemas complejos y construyendo soluciones fiables mediante código limpio, eficiente y mantenible.
+Me gusta construir experiencias web limpias, intuitivas y visualmente cuidadas, donde cada elemento tenga un propósito. Disfruto trabajando con interfaces modernas, explorando nuevas formas de presentar información y transformando diseños en experiencias funcionales.
 
-Actualmente estoy enfocado en ampliar mis conocimientos, explorar nuevas tecnologías y desarrollar proyectos que conviertan ideas en realidad.
+Mi enfoque se basa en combinar estética, usabilidad y rendimiento, buscando siempre soluciones sencillas a problemas complejos.
 
 ## Tecnologías
 
-**Lenguajes de programación**
+**Lenguajes**
 
-JavaScript · TypeScript · Python · Java
+HTML · CSS · JavaScript · TypeScript
 
-**Desarrollo frontend**
+**Frontend**
 
-React · Next.js · HTML · CSS · Tailwind CSS
+React · Next.js · Tailwind CSS
 
-**Desarrollo backend**
+**Diseño e interfaces**
 
-Node.js · Express · APIs REST
+Diseño minimalista · UI/UX · Diseño responsive · Sistemas de diseño
 
-**Herramientas y entorno**
+**Herramientas**
 
-Git · GitHub · Linux · Docker · Visual Studio Code
+Git · GitHub · Figma · Visual Studio Code
 
 ## Proyectos
 
-Una selección de proyectos, experimentos e ideas en los que trabajo actualmente.
+Desarrollo proyectos personales y experimentos enfocados en el desarrollo web, las interfaces modernas y la exploración de nuevas ideas.
 
-Explora mis repositorios para descubrir lo que estoy construyendo.
+Me interesa crear productos digitales que destaquen por su simplicidad, funcionalidad y atención al detalle.
 
-## Filosofía de desarrollo
+## Filosofía
 
-- Código limpio, organizado y mantenible.
-- Aprendizaje y mejora continua.
-- Resolución de problemas mediante tecnología.
-- Rendimiento, escalabilidad y usabilidad.
-- Atención al detalle en cada desarrollo.
+- Menos ruido, más intención.
+- Cada elemento debe tener un propósito.
+- El diseño también es funcionalidad.
+- Código limpio y soluciones eficientes.
+- La simplicidad es el resultado de pensar bien las cosas.
+- Atención al detalle en cada interacción.
 
 ## Contacto
 
-Me interesa conectar con personas apasionadas por la tecnología, el desarrollo de software y la innovación.
-
-Puedes explorar mis repositorios o ponerte en contacto conmigo para colaborar en nuevos proyectos.
+Siempre abierto a conocer desarrolladores, diseñadores y personas interesadas en crear productos digitales.
 
 ---
 
-*Construir con propósito. Mejorar en cada iteración.*
+*Diseñar con intención. Desarrollar con precisión.*
