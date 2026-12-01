@@ -42,7 +42,3 @@ Me interesa crear productos digitales que destaquen por su simplicidad, funciona
 ## Contacto
 
 Siempre abierto a conocer desarrolladores, diseñadores y personas interesadas en crear productos digitales.
-
----
-
-*Diseñar con intención. Desarrollar con precisión.*
