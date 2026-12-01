@@ -1,43 +1,57 @@
-<div align="center">
+# GUERRERO
 
-# Guerrero
+### Desarrollador de Software | Construyendo experiencias digitales
 
-**Web Developer** · Building modern web experiences, one project at a time
-
-[![GitHub](https://img.shields.io/badge/GitHub-GuerreeroDev-181717?style=flat-square&logo=github)](https://github.com/GuerreeroDev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-GuerreeroDev-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/GuerreeroDev)
-[![Email](https://img.shields.io/badge/guerreerodev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:guerreerodev@gmail.com)
-
-</div>
+Diseño y desarrollo soluciones digitales modernas, centradas en una arquitectura limpia, interfaces intuitivas y software escalable.
 
 ---
 
-## About
+## Sobre mí
 
-Frontend-focused developer with a passion for building interfaces that are fast, accessible, and easy to maintain. Currently exploring modern web architectures and pushing my craft further with every project.
+Soy un desarrollador apasionado por la tecnología, la ingeniería de software y el aprendizaje continuo.
 
-- Working on new projects - always something in progress
-- Deepening expertise in modern web technologies and best practices
-- Strong believer in clean code and scalable architecture
+Disfruto transformando ideas en productos funcionales, resolviendo problemas complejos y construyendo soluciones fiables mediante código limpio, eficiente y mantenible.
+
+Actualmente estoy enfocado en ampliar mis conocimientos, explorar nuevas tecnologías y desarrollar proyectos que conviertan ideas en realidad.
+
+## Tecnologías
+
+**Lenguajes de programación**
+
+JavaScript · TypeScript · Python · Java
+
+**Desarrollo frontend**
+
+React · Next.js · HTML · CSS · Tailwind CSS
+
+**Desarrollo backend**
+
+Node.js · Express · APIs REST
+
+**Herramientas y entorno**
+
+Git · GitHub · Linux · Docker · Visual Studio Code
+
+## Proyectos
+
+Una selección de proyectos, experimentos e ideas en los que trabajo actualmente.
+
+Explora mis repositorios para descubrir lo que estoy construyendo.
+
+## Filosofía de desarrollo
+
+- Código limpio, organizado y mantenible.
+- Aprendizaje y mejora continua.
+- Resolución de problemas mediante tecnología.
+- Rendimiento, escalabilidad y usabilidad.
+- Atención al detalle en cada desarrollo.
+
+## Contacto
+
+Me interesa conectar con personas apasionadas por la tecnología, el desarrollo de software y la innovación.
+
+Puedes explorar mis repositorios o ponerte en contacto conmigo para colaborar en nuevos proyectos.
 
 ---
 
-## Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
----
-
-<div align="center">
-
-*Open to collaborations and interesting projects.*
-**guerreerodev@gmail.com**
-
-</div>
+*Construir con propósito. Mejorar en cada iteración.*
