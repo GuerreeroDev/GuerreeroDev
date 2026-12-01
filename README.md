@@ -14,7 +14,7 @@ HTML · CSS · JavaScript · TypeScript
 
 **Frontend**
 
-React · Next.js · Tailwind CSS
+React · Vite · Tailwind CSS
 
 **Diseño e interfaces**
 
