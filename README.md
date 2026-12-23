@@ -1,34 +1,49 @@
-# GUERRERO
+# Guerrero
 
-**Software Developer · Product Builder**
+**Independent Developer · Digital Product Builder**
 
-I turn ideas into digital products. From the first concept to the final implementation, I enjoy building software that is useful, intuitive and thoughtfully designed.
-
-### What I do
-
-- **Development** — Building modern applications and scalable web experiences.
-- **Product** — Turning ideas into functional products with a focus on usability.
-- **Design** — Creating clean interfaces where every detail has a purpose.
-
-### Selected Work
-
-**[FloatBar](https://github.com/GuerreeroDev/FloatBar)**  
-A macOS utility designed to make everyday workflows smoother.
-
-**[Clean Hero Website](https://github.com/GuerreeroDev/clean-hero-website)**  
-A minimal web experience focused on visual clarity and modern design.
-
-**[FiveM Projects](https://github.com/GuerreeroDev)**  
-Custom scripts and interfaces built to improve the FiveM experience.
-
-### Tech Stack
-
-`JavaScript` `TypeScript` `React` `Swift` `Lua` `HTML` `CSS`
-
-### Beyond the Code
-
-Curious by nature. Passionate about technology, product development and turning ambitious ideas into reality.
+I build software with a focus on functionality, simplicity and detail. Interested in exploring ideas, experimenting with technology and turning concepts into useful digital experiences.
 
 ---
 
-[GitHub](https://github.com/GuerreeroDev) · **Building things that matter.**
+### Currently
+
+Exploring new technologies, developing personal projects and continuously improving my approach to software engineering.
+
+### Selected work
+
+**01 / [Project Name](link)**
+
+A short, meaningful description of the project and what makes it different.
+
+**02 / [Project Name](link)**
+
+An application or tool built to solve a specific problem through thoughtful engineering.
+
+**03 / [Project Name](link)**
+
+An experiment focused on exploring new technologies and ideas.
+
+### Areas of interest
+
+- Software engineering
+- Product development
+- Interface design
+- Application development
+- Open source
+
+### Toolkit
+
+**Development**  
+`JavaScript` `TypeScript` `Swift` `Lua`
+
+**Web**  
+`HTML` `CSS` `React`
+
+### Find me
+
+[GitHub](https://github.com/GuerreeroDev) · [Contact](mailto:your@email.com)
+
+---
+
+<sub>Always building. Always learning.</sub>
