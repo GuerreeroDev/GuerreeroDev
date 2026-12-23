@@ -10,7 +10,7 @@ Exploring **frontend development**, building personal projects and experimenting
 
 ---
 
-### Selected Projects
+### Projects
 
 **[FloatBar](https://github.com/GuerreeroDev/FloatBar)** · Personal Project
 
