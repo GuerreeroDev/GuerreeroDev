@@ -40,10 +40,4 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 ---
 
-### Find me
-
-[GitHub](https://github.com/GuerreeroDev)
-
----
-
 <sub>Always building, always improving.</sub>
