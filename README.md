@@ -4,9 +4,13 @@
 
 I build websites and interactive interfaces, focusing on clean design, usability and the details behind a good user experience. I enjoy turning ideas into working products, from the first design in Figma to the final implementation.
 
-### What I'm working on
+---
+
+### Currently
 
 Exploring frontend development, building personal projects and experimenting with different ways to create better web experiences.
+
+---
 
 ### Selected Projects
 
@@ -22,12 +26,24 @@ A clean hero section concept built with HTML, CSS and JavaScript.
 
 Custom interfaces and resources for FiveM, including a job selector, menu system, speedometer and permanent ID system.
 
+---
+
 ### Technologies & Tools
 
-**Development** · HTML · CSS · JavaScript · React · Vite · Tailwind CSS
+**Development**
 
-**Design & Workflow** · Figma · Git
+`HTML` · `CSS` · `JavaScript` · `React` · `Vite` · `Tailwind CSS`
+
+**Design & Workflow**
+
+`Figma` · `Git`
 
 ---
 
-[GitHub](https://github.com/GuerreeroDev) · Always building, always improving.
+### Find me
+
+[GitHub](https://github.com/GuerreeroDev)
+
+---
+
+<sub>Always building, always improving.</sub>
