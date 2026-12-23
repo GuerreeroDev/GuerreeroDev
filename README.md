@@ -28,8 +28,8 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 ### I work with
 
-**Development** · `HTML` · `CSS` · `JavaScript` · `React` · `Vue` · `Tailwind CSS`
+**Development** `HTML` · `CSS` · `JavaScript` · `React` · `Vue` · `Tailwind CSS`
 
-**Games**: `Lua` · `FiveM UIs` · `ESX` · `QBCore` · `Qbox`
+**Games** `Lua` · `FiveM UIs` · `ESX` · `QBCore` · `Qbox`
 
-**Design & Workflow** · `Figma` · `Git`
+**Design & Workflow** `Figma` · `Git`
