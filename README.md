@@ -1,49 +1,52 @@
 # Guerrero
 
-**Independent Developer · Digital Product Builder**
+**Web Developer · Frontend Developer**
 
-I build software with a focus on functionality, simplicity and detail. Interested in exploring ideas, experimenting with technology and turning concepts into useful digital experiences.
+I build modern websites and digital experiences, combining clean code, thoughtful design and attention to detail. Passionate about web technologies, interface development and turning ideas into functional products.
 
 ---
 
-### Currently
+### What I'm up to
 
-Exploring new technologies, developing personal projects and continuously improving my approach to software engineering.
+Currently focused on improving my web development skills, exploring modern frontend technologies and building projects that combine functionality with great user experiences.
 
-### Selected work
+### Selected Projects
 
-**01 / [Project Name](link)**
+**01 — [Project Name](link)**
 
-A short, meaningful description of the project and what makes it different.
+A modern web experience focused on clean interfaces, usability and performance.
 
-**02 / [Project Name](link)**
+**02 — [Project Name](link)**
 
-An application or tool built to solve a specific problem through thoughtful engineering.
+A personal project exploring frontend development, responsive design and modern web technologies.
 
-**03 / [Project Name](link)**
+**03 — [Project Name](link)**
 
-An experiment focused on exploring new technologies and ideas.
+A web-based solution built to turn an idea into a practical digital product.
 
-### Areas of interest
+### What I do
 
-- Software engineering
-- Product development
-- Interface design
-- Application development
-- Open source
+- Frontend development
+- Responsive web design
+- User interface development
+- Web application development
+- Performance and accessibility
 
-### Toolkit
+### Tech Stack
 
-**Development**  
-`JavaScript` `TypeScript` `Swift` `Lua`
+**Languages**  
+`JavaScript` · `TypeScript` · `HTML` · `CSS`
 
-**Web**  
-`HTML` `CSS` `React`
+**Frontend**  
+`React` · `Next.js` · `Tailwind CSS`
+
+**Tools**  
+`Git` · `GitHub` · `Figma`
 
 ### Find me
 
-[GitHub](https://github.com/GuerreeroDev) · [Contact](mailto:your@email.com)
+[GitHub](https://github.com/GuerreeroDev) · [Email](mailto:your@email.com)
 
 ---
 
-<sub>Always building. Always learning.</sub>
+<sub>Designed with purpose. Built with code.</sub>
