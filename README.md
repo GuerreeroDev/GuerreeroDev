@@ -30,12 +30,12 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 **Development**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind&theme=dark&size=48" />
-</p>
+`HTML` · `CSS` · `JavaScript` · `React` · `Vite` · `Tailwind CSS`
 
 **Design & Workflow**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,git&theme=dark&size=48" />
-</p>
+`Figma` · `Git`
+
+---
+
+<sub>Always building, always improving.</sub>
