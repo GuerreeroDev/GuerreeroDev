@@ -35,7 +35,3 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 **Design & Workflow**
 
 `Figma` · `Git`
-
----
-
-<sub>Always building, always improving.</sub>
