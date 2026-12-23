@@ -30,15 +30,17 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 **Development**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind&theme=dark&size=48" />
-</p>
+\<table>   \<tr>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="24" height="24" />\</td>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="24" height="24" />\</td>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="24" height="24" />\</td>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" width="24" height="24" />\</td>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg)" width="24" height="24" />\</td>     \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg)" width="24" height="24" />\</td>   \</tr> \</table>
 
 **Design & Workflow**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,git&theme=dark&size=48" />
-</p>
+\<table>
+&#x20; \<tr>
+&#x20;   \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg)" width="24" height="24" />\</td>
+&#x20;   \<td bgcolor="#1c1c1c" align="center">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="24" height="24" />\</td>
+&#x20; \</tr>
+\</table>
+
 
 ---
 
