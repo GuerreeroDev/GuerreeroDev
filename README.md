@@ -12,11 +12,11 @@ Exploring frontend development, building personal projects and experimenting wit
 
 ### Selected Projects
 
-**[FloatBar](https://github.com/GuerreeroDev/FloatBar)** · Personal project
+**[FloatBar](https://github.com/GuerreeroDev/FloatBar)** · Personal Project
 
 A macOS utility that brings the active application's menu bar directly above its window.
 
-**[Clean Hero Website](https://github.com/GuerreeroDev/clean-hero-website)** · Web design
+**[Clean Hero Website](https://github.com/GuerreeroDev/clean-hero-website)** · Web Design
 
 A clean hero section concept built with HTML, CSS and JavaScript.
 
