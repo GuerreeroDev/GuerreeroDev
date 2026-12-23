@@ -6,7 +6,7 @@ I build websites and interactive interfaces, focusing on clean design, usability
 
 ### Currently
 
-Exploring **frontend development**, building personal projects and experimenting with different ways to create better web experiences.
+Exploring ***frontend development***, building personal projects and experimenting with different ways to create better web experiences.
 
 ---
 
