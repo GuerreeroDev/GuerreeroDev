@@ -1,25 +1,33 @@
 # Guerrero
 
-**Web Developer**
+**Web Developer · Frontend Development**
 
-I build websites and digital products, with an interest in frontend development, interface design and the details that make a product feel right.
+I build websites and interactive interfaces, focusing on clean design, usability and the details behind a good user experience. I enjoy turning ideas into working products, from the first design in Figma to the final implementation.
 
-### Currently
+### What I'm working on
 
-Working on personal projects, exploring new web technologies and improving how I design and build for the web.
+Exploring frontend development, building personal projects and experimenting with different ways to create better web experiences.
 
-### Selected work
+### Selected Projects
 
-**[Project name](link)** — A short description of what you built and why.
+**[FloatBar](https://github.com/GuerreeroDev/FloatBar)** · Personal project
 
-**[Project name](link)** — A short description highlighting the technical side.
+A macOS utility that brings the active application's menu bar directly above its window.
 
-**[Project name](link)** — Something worth showing, not just another repository.
+**[Clean Hero Website](https://github.com/GuerreeroDev/clean-hero-website)** · Web design
 
-### Tools I use
+A clean hero section concept built with HTML, CSS and JavaScript.
 
-`JavaScript` `TypeScript` `React` `Next.js` `HTML` `CSS` `Git`
+**[FiveM Projects](https://github.com/GuerreeroDev?tab=repositories)** · UI Development
+
+Custom interfaces and resources for FiveM, including a job selector, menu system, speedometer and permanent ID system.
+
+### Technologies & Tools
+
+**Development** · HTML · CSS · JavaScript · React · Vite · Tailwind CSS
+
+**Design & Workflow** · Figma · Git
 
 ---
 
-[GitHub](https://github.com/GuerreeroDev)
+[GitHub](https://github.com/GuerreeroDev) · Always building, always improving.
