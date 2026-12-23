@@ -39,7 +39,3 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 <p align="left">
   <img src="https://skillicons.dev/icons?i=figma,git&theme=dark&size=48" />
 </p>
-
----
-
-<sub>Always building, always improving.</sub>
