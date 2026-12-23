@@ -28,6 +28,6 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 ### I work with
 
-**Development**: `HTML` · `CSS` · `JavaScript` · `React` · `Vue` · `Tailwind CSS`
+**Development** · `HTML` · `CSS` · `JavaScript` · `React` · `Vue` · `Tailwind CSS`
 
-**Design & Workflow**: `Figma` · `Git`
+**Design & Workflow** · `Figma` · `Git`
