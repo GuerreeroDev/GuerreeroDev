@@ -1,5 +1,3 @@
-# Guerrero
-
 **Web Developer · Frontend Development**
 
 I build websites and interactive interfaces, focusing on clean design, usability and the details behind a good user experience. I enjoy turning ideas into working products, from the first design in Figma to the final implementation.
