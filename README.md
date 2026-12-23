@@ -1,22 +1,34 @@
-# Guerrero
+# GUERRERO
 
-Software developer focused on building digital products, modern interfaces and practical solutions.
+**Software Developer · Product Builder**
 
-### About
+I turn ideas into digital products. From the first concept to the final implementation, I enjoy building software that is useful, intuitive and thoughtfully designed.
 
-Interested in software engineering, product development and interface design. Always looking to build, learn and improve.
+### What I do
 
-### Selected Projects
+- **Development** — Building modern applications and scalable web experiences.
+- **Product** — Turning ideas into functional products with a focus on usability.
+- **Design** — Creating clean interfaces where every detail has a purpose.
+
+### Selected Work
 
 **[FloatBar](https://github.com/GuerreeroDev/FloatBar)**  
-A macOS utility designed to improve everyday workflows.
+A macOS utility designed to make everyday workflows smoother.
 
 **[Clean Hero Website](https://github.com/GuerreeroDev/clean-hero-website)**  
-A minimal web design concept built with HTML, CSS and JavaScript.
+A minimal web experience focused on visual clarity and modern design.
 
 **[FiveM Projects](https://github.com/GuerreeroDev)**  
-Custom scripts and interfaces for the FiveM ecosystem.
+Custom scripts and interfaces built to improve the FiveM experience.
 
-### Technologies
+### Tech Stack
 
-`JavaScript` · `TypeScript` · `React` · `Swift` · `Lua` · `HTML` · `CSS`
+`JavaScript` `TypeScript` `React` `Swift` `Lua` `HTML` `CSS`
+
+### Beyond the Code
+
+Curious by nature. Passionate about technology, product development and turning ambitious ideas into reality.
+
+---
+
+[GitHub](https://github.com/GuerreeroDev) · **Building things that matter.**
