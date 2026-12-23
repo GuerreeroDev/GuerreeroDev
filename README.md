@@ -1,52 +1,25 @@
 # Guerrero
 
-**Web Developer · Frontend Developer**
+**Web Developer**
 
-I build modern websites and digital experiences, combining clean code, thoughtful design and attention to detail. Passionate about web technologies, interface development and turning ideas into functional products.
+I build websites and digital products, with an interest in frontend development, interface design and the details that make a product feel right.
 
----
+### Currently
 
-### What I'm up to
+Working on personal projects, exploring new web technologies and improving how I design and build for the web.
 
-Currently focused on improving my web development skills, exploring modern frontend technologies and building projects that combine functionality with great user experiences.
+### Selected work
 
-### Selected Projects
+**[Project name](link)** — A short description of what you built and why.
 
-**01 — [Project Name](link)**
+**[Project name](link)** — A short description highlighting the technical side.
 
-A modern web experience focused on clean interfaces, usability and performance.
+**[Project name](link)** — Something worth showing, not just another repository.
 
-**02 — [Project Name](link)**
+### Tools I use
 
-A personal project exploring frontend development, responsive design and modern web technologies.
-
-**03 — [Project Name](link)**
-
-A web-based solution built to turn an idea into a practical digital product.
-
-### What I do
-
-- Frontend development
-- Responsive web design
-- User interface development
-- Web application development
-- Performance and accessibility
-
-### Tech Stack
-
-**Languages**  
-`JavaScript` · `TypeScript` · `HTML` · `CSS`
-
-**Frontend**  
-`React` · `Next.js` · `Tailwind CSS`
-
-**Tools**  
-`Git` · `GitHub` · `Figma`
-
-### Find me
-
-[GitHub](https://github.com/GuerreeroDev) · [Email](mailto:your@email.com)
+`JavaScript` `TypeScript` `React` `Next.js` `HTML` `CSS` `Git`
 
 ---
 
-<sub>Designed with purpose. Built with code.</sub>
+[GitHub](https://github.com/GuerreeroDev)
