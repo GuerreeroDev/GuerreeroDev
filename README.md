@@ -36,4 +36,4 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 
 ---
 
-**Email** · guerreerodev@gmail.com
+guerreerodev@gmail.com
