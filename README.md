@@ -1,6 +1,6 @@
 ### Web Developer · Frontend Development
 
-I build websites and interactive interfaces, focusing on clean design, usability and the details behind a good user experience. I enjoy turning ideas into working products, from the first design in [Figma](https://www.figma.com/) to the final implementation.
+I build websites and interactive interfaces, focusing on clean design, usability and the details behind a great user experience. I enjoy turning ideas into working products, from the first design in [Figma](https://www.figma.com/) to the final implementation, and collaborating on projects that bring creative ideas to life.
 
 ---
 
@@ -33,3 +33,9 @@ Custom interfaces and resources for FiveM, including a job selector, menu system
 **Games** · `Lua` · `FiveM UIs` · `ESX` · `QBCore` · `Qbox`
 
 **Design & Workflow** · `Figma` · `Git`
+
+---
+
+### Contact
+
+**Email** · guerreerodev@gmail.com
